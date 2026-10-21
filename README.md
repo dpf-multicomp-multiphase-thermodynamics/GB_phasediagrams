@@ -1,6 +1,8 @@
 # GB_phasediagrams
-Provides codes for constructing phase diagrams of ternary systems (bulk and grain boundary) using free energy data. Convex hulls are built with the Qhull package, and ternary diagrams are plotted using the mpltern library. The tool supports thermodynamic studies of interface phase stability.
+The current code is developed based on the density-based thermodynamics and phase-field framework for CALPHAD-integrated Grain Boundary Thermodynamic modelling.
+It provides codes for constructing phase diagrams of ternary systems (bulk and grain boundary) using free energy data. Convex hulls are built with the Qhull package, and ternary diagrams are plotted using the mpltern library. The tool supports thermodynamic studies of interface phase stability.
 
+XXX Dear JM: Model and concept section and citations needed xxx
 
 ## 📚 Dependencies and Attribution
 
