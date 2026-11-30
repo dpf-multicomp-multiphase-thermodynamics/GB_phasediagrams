@@ -2,13 +2,38 @@
 The current code is developed based on the density-based thermodynamics and phase-field framework for CALPHAD-integrated Grain Boundary Thermodynamic modelling.
 It provides codes for constructing phase diagrams of ternary systems (bulk and grain boundary) using free energy data. Convex hulls are built with the Qhull package, and ternary diagrams are plotted using the mpltern library. The tool supports thermodynamic studies of interface phase stability.
 
-XXX Dear JM: Model and concept section and citations needed (model paper, joint papers) XXX
 
-## 📚 Dependencies and Attribution
+## Model and Citation
+
+The underlying density-based grain boundary thermodynamic model is
+described in Reference [1]. Its application to ternary alloy systems,
+including the computational methodology for constructing bulk and grain
+boundary phase diagrams and investigating grain boundary segregation,
+is presented in Reference [2]. The codes provided in this repository
+are associated with the latter work.
+
+If you use this repository or its underlying methodology in your
+research, please cite the following publications:
+
+**[1] Theoretical model for grain boundary thermodynamics**
+
+Darvishi Kamachali, R. (2020). A model for grain boundary thermodynamics.
+*RSC Advances*, **10**(45), 26728–26741.
+https://doi.org/10.1039/D0RA04682E
+
+**[2] Application to ternary alloy systems**
+
+Murugan, J., & Darvishi Kamachali, R. (2025). High-throughput
+investigation of grain boundary segregation landscape in the
+Fe–Ni–Cr system. *Journal of Materials Science*, **60**(46), 23831–23851.
+https://doi.org/10.1007/s10853-025-11717-5
+
+
+### 📚 Dependencies and Attribution
 
 This project uses the following third-party tools:
 
-### Qhull
+#### Qhull
 
 - **Usage**: Used for convex hull construction via `qconvex.exe`.
 - **Website**: http://www.qhull.org/
@@ -20,7 +45,7 @@ This project uses the following third-party tools:
 
 ---
 
-### mpltern
+#### mpltern
 
 - **Usage**: Used for plotting ternary plots in Python.
 - **Website**: https://mpltern.readthedocs.io/en/latest/#
@@ -32,7 +57,7 @@ This project uses the following third-party tools:
 
 ---
 
-### matplotlib
+#### matplotlib
 
 - **Usage**: Used for plotting phase diagrams and visualizations.
 - **Website**: https://matplotlib.org/stable/
