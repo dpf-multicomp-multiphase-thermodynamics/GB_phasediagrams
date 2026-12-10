@@ -15,18 +15,18 @@ are associated with the latter work.
 If you use this repository or its underlying methodology in your
 research, please cite the following publications:
 
-**[1] Theoretical model for grain boundary thermodynamics**
-
-Darvishi Kamachali, R. (2020). A model for grain boundary thermodynamics.
-*RSC Advances*, **10**(45), 26728–26741.
-https://doi.org/10.1039/D0RA04682E
-
-**[2] Application to ternary alloy systems**
+**[1] Application to ternary alloy systems**
 
 Murugan, J., & Darvishi Kamachali, R. (2025). High-throughput
 investigation of grain boundary segregation landscape in the
 Fe–Ni–Cr system. *Journal of Materials Science*, **60**(46), 23831–23851.
 https://doi.org/10.1007/s10853-025-11717-5
+
+**[2] Theoretical model for grain boundary thermodynamics**
+
+Darvishi Kamachali, R. (2020). A model for grain boundary thermodynamics.
+*RSC Advances*, **10**(45), 26728–26741.
+https://doi.org/10.1039/D0RA04682E
 
 
 ### 📚 Dependencies and Attribution
